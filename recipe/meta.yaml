@@ -3,7 +3,7 @@
 
 package:
   name: r-minerva
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2f26353d8fcc989ac698c4e45bb683801b1a7bb60b14903d05a4d73c629c590f
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
